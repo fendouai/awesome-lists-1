@@ -5,6 +5,7 @@
 * [Big Data](https://github.com/onurakpolat/awesome-bigdata)
 * [Machine Learning](https://github.com/josephmisiti/awesome-machine-learning)
 * [Deep Learning](https://github.com/ChristosChristofidis/awesome-deep-learning)
+* [Embodied AI](https://github.com/fendouai/awesome-embodied-ai)
 * [Public Datasets](https://github.com/awesomedata/awesome-public-datasets)
 * [Design Patterns](https://github.com/DovAmir/awesome-design-patterns)
 * [Amazon AWS](https://github.com/donnemartin/awesome-aws)
